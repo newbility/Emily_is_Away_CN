@@ -26,6 +26,8 @@
 
 ## 安装与检查
 
+本作可在 [Steam 正版商店](https://store.steampowered.com/app/417860/Emily_is_Away/) 免费获取，无需付费。安装器的正版确认及通用免责声明中“已购买正版游戏”对本作指从 Steam 合法领取原版。
+
 1. 下载 Release 的 ZIP 及 SHA-256 校验文件，校验后完整解压到游戏目录外的独立文件夹，不要直接把 ZIP 或隔离测试副本覆盖到游戏目录。
 2. 正常退出 Emily is Away，**无需退出 Steam**。双击 EIA_CN_Installer.exe。若被 Windows 安全功能阻止，先核实下载来源、文件哈希和安全提示，不关闭安全保护、不以未知文件替代。
 3. 自动检测 Steam 路径，也可手动粘贴或浏览选择包含 emily is away.exe 的合法原版游戏目录。先点击「检查兼容性」，查看日志。
